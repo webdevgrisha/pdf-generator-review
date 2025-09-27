@@ -1,0 +1,33 @@
+.greyBtn {
+  border: 1px solid rgba(104, 108, 120, 0.15);
+  color: #686c78;
+}
+
+.greyBtn svg {
+  fill: #686c78;
+}
+
+.greyBtn:hover {
+  background: #3367b1;
+  border-color: #3367b1;
+  color: #fff;
+}
+
+.greyBtn:hover svg {
+  fill: #fff;
+}
+
+.blueBtn {
+  border: 1px solid #3367b1;
+  background: #3367b1;
+  color: #fff;
+}
+
+.blueBtn svg {
+  fill: #fff;
+}
+
+.blueBtn:hover {
+  background: #034ea2;
+  border: 1px solid #034ea2;
+}

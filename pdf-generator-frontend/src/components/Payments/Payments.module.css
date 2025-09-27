@@ -1,0 +1,65 @@
+.paymentsWrapper {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  flex-direction: column;
+  gap: 20px;
+
+  width: 100%;
+}
+
+.largeBlock {
+  display: flex;
+  align-items: center;
+
+  width: 100%;
+}
+
+.smallBlock {
+  display: flex;
+  align-items: center;
+
+  min-width: 200px;
+  width: auto;
+}
+
+.btnsWrapper {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+
+  gap: 20px;
+
+  width: 100%;
+}
+
+.addBtn {
+  border-color: rgba(3, 78, 162, 0.15);
+  color: #034ea2;
+}
+
+.addBtn:hover {
+  background: rgba(3, 78, 162, 0.15);
+}
+
+.removeBtn {
+  border-color: rgba(255, 97, 87, 0.15);
+  color: #ff6157;
+}
+
+.removeBtn:hover {
+  background: rgba(255, 97, 87, 0.15);
+}
+
+@media screen and (max-width: 768px) {
+  .smallBlock {
+    min-width: auto;
+    width: 100%;
+  }
+}
+
+@media screen and (max-width: 400px) {
+  .btnsWrapper {
+    flex-wrap: wrap;
+  }
+}
