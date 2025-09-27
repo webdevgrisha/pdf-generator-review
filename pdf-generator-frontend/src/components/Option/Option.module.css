@@ -1,0 +1,83 @@
+.optionCard {
+  position: relative;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+
+  gap: 10px;
+
+  width: 100%;
+  height: 125px;
+
+  border: 1px solid rgba(104, 108, 120, 0.2);
+  background-color: transparent;
+
+  color: inherit;
+
+  cursor: pointer;
+
+  transition: all 0.2s ease-in-out;
+}
+
+.optionCard:focus-within {
+  outline: none;
+}
+
+.optionCard:has(input[type="radio"]:focus-visible) {
+  outline: 2px solid #3367b1;
+  outline-offset: 2px;
+}
+
+.optionCard:hover {
+  background: rgba(205, 221, 244, 0.4);
+  border: 1px solid rgba(51, 103, 177, 0.8);
+
+  color: #034ea2;
+}
+
+.optionCard:has(input:checked) {
+  background: rgba(205, 221, 244, 0.4);
+  border: 1px solid rgba(51, 103, 177, 0.8);
+
+  color: #034ea2;
+}
+
+.optionCard > .name {
+  font-size: 1.2rem;
+  line-height: 24px;
+  font-weight: 600;
+
+  color: inherit;
+
+  transition: all 0.2s ease-in-out;
+}
+
+.visuallyHidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+@media screen and (max-width: 300px) {
+  .optionCard {
+    height: 90px;
+    gap: 0px;
+  }
+
+  .icon {
+    height: 50px;
+  }
+
+  .icon > svg {
+    width: 100%;
+    height: 100%;
+  }
+}

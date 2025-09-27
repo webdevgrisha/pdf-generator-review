@@ -1,0 +1,50 @@
+:where(.btn) {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 5px;
+
+  padding: 0 15px;
+
+  min-width: 200px;
+  height: 44px;
+
+  border: 1px solid;
+
+  font-size: 1rem;
+  line-height: 20px;
+  font-weight: 600;
+  cursor: pointer;
+  background: none;
+
+  transition: all 0.2s ease-in-out;
+}
+
+:where(.btn:disabled) {
+  cursor: not-allowed;
+  opacity: 0.5;
+  border-color: rgba(0, 0, 0, 0.1);
+}
+
+:where(.btn svg) {
+  transition: all 0.2s ease-in-out;
+}
+
+:where(.btn:disabled:hover),
+:where(.btn:disabled:active),
+:where(.btn:disabled:focus) {
+  background: none;
+  box-shadow: none;
+  transform: none;
+}
+
+:where(.btn:disabled *) {
+  cursor: inherit;
+}
+
+@media screen and (max-width: 600px) {
+  .btn {
+    min-width: auto;
+    width: 100%;
+  }
+}

@@ -1,0 +1,39 @@
+.optionsBlock {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+
+  flex-direction: column;
+
+  gap: 20px;
+
+  width: 100%;
+
+  border: none;
+  padding: 0;
+  margin: 0;
+  min-inline-size: 0;
+}
+
+.optionsBlock > legend {
+  padding: 0;
+  margin: 0;
+}
+
+.optionsWrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  gap: 20px;
+
+  width: 100%;
+
+  margin-top: 20px;
+}
+
+@media screen and (max-width: 300px) {
+  .optionsWrapper {
+    flex-wrap: wrap;
+  }
+}

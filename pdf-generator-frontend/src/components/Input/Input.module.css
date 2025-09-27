@@ -1,0 +1,77 @@
+.inputWrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+
+  gap: 20px;
+
+  width: 100%;
+}
+
+.label {
+  font-size: 1rem;
+  line-height: 20px;
+  font-weight: 500;
+}
+
+.control {
+  position: relative;
+  width: 100%;
+}
+
+.input {
+  display: block;
+  width: 100%;
+  height: 44px;
+  border: 1px solid rgba(104, 108, 120, 0.2);
+  outline: none;
+  padding: 11px 16px;
+  font-size: 1rem;
+  line-height: 20px;
+
+  transition: all 0.2s ease-in-out;
+}
+
+.inputIcon {
+  padding-right: 44px;
+}
+
+.input:focus {
+  border: 1px solid rgba(51, 103, 177, 0.8);
+}
+
+.inputFill {
+  background: rgba(10, 172, 134, 0.1);
+  border: 1px solid rgba(10, 172, 134, 0.8);
+}
+
+.inputError {
+  background: rgba(255, 62, 50, 0.1);
+  border: 1px solid rgba(255, 62, 50, 0.8);
+}
+
+.inputError:focus {
+  border: 1px solid rgba(255, 62, 50, 0.8);
+}
+
+.inputErrorText {
+  margin-top: -15px;
+  align-self: flex-end;
+  top: calc(100% + 5px);
+  color: #ff6157;
+  font-size: 10px;
+  line-height: 10px;
+}
+
+.icon {
+  position: absolute;
+  right: 8px;
+  top: 50%;
+  transform: translateY(-50%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 44px;
+  width: 44px;
+}

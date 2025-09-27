@@ -1,0 +1,14 @@
+.copy {
+  border: none;
+  background: transparent;
+
+  cursor: pointer;
+}
+
+.copy svg path {
+  transition: fill 0.25s ease;
+}
+
+.copy:hover svg path {
+  fill: #2263b8;
+}
